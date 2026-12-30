@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xitizkafley.github.io/little-haven-preview/sitemap.xml
