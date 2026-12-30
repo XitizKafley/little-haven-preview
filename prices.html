@@ -9,19 +9,23 @@
 <link rel="stylesheet" href="style.css">
 <style>:root{--primary:#26343f;--accent:#a98f5f;--bg:#f5f0e6;--ink:#1f2428}</style>
 </head><body>
-<header><div class="nav"><a class="logo" href="index.html">A Little Haven Homestay</a>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar">Preview &middot; sample prices &middot; owner confirms everything</div>
+<header><div class="nav"><a class="logo" href="index.html"><span class="monogram" aria-hidden="true">A</span>A Little Haven Homestay</a>
 <nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="prices.html" aria-current="page">Rooms</a><a href="gallery.html">Gallery</a><a href="book.html">Book</a></nav></div></header>
-<main class="wrap"><h1>Rooms and prices</h1>
-<p class="muted">Sample prices for this preview. Tap + to build an enquiry; the owner confirms the real price.</p>
+<main class="wrap" id="main"><section class="page-hero reveal"><span class="eyebrow">A Little Haven Homestay &middot; Sample prices</span>
+<h1>Rooms and prices</h1>
+<p class="lede">Tap + to build your enquiry. The owner confirms the real price, availability and everything included.</p></section>
 <div class="toolbar" id="tabs" role="group" aria-label="Filter by category"></div>
 <div class="toolbar"><input id="search" type="search" placeholder="Search rooms" aria-label="Search"><label>Nights <input id="nights" type="number" min="1" value="1" inputmode="numeric"></label></div>
 <div class="grid" id="items" data-business="A Little Haven Homestay" data-whatsapp="918558943273"></div>
-<div class="card totalbar"><strong id="total">Pick items to see a sample total</strong>
+<div class="card totalbar"><strong id="total" aria-live="polite">Pick items to see a sample total</strong>
 <span><button class="btn" id="clear" type="button">Clear</button>
 <a class="btn wa" id="wa-enquiry" href="https://wa.me/918558943273" target="_blank" rel="noopener">Send enquiry on WhatsApp</a></span></div>
+<p class="muted">Sample total only, no payment is taken here. Confirm dates, people, food and pickup with the owner.</p>
 <script type="application/json" id="items-data">[{"category": "Rooms", "desc": "Sample price. Owner confirms real rate, size and view.", "name": "Deluxe double room", "price": 1800, "unit": "night"}, {"category": "Rooms", "desc": "Sample price. Owner confirms real rate and bedding.", "name": "Family room", "price": 2800, "unit": "night"}, {"category": "Food", "desc": "Sample price. Owner confirms menu and timing.", "name": "Home dinner", "price": 350, "unit": "person"}, {"category": "Services", "desc": "Sample price. Owner confirms route and vehicle.", "name": "Station pickup", "price": 1200, "unit": "trip"}]</script>
-<section aria-label="Location"><h2>Find us</h2>
-<p>Middle Turyok, Sittong 2</p>
+<section class="section reveal" aria-label="Location"><div class="section-head"><div><span class="eyebrow">The way here</span><h2>Find us</h2></div>
+<p class="muted">Middle Turyok, Sittong 2. Save the pin before you travel, hill roads and mobile signal can be patchy.</p></div>
 <iframe class="map" title="Google Map for A Little Haven Homestay" loading="lazy"
  src="https://www.google.com/maps?q=A+Little+Haven+Homestay+Middle+Turyok%2C+Sittong+2&amp;output=embed"></iframe>
 <p class="map-actions"><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=A+Little+Haven+Homestay+Middle+Turyok%2C+Sittong+2" target="_blank" rel="noopener">Get directions</a>
@@ -33,9 +37,10 @@
 <p><a class="btn primary" href="mailto:info.xitiz@gmail.com?subject=I%20want%20a%20website%20like%20this">info.xitiz@gmail.com</a></p>
 <p class="muted">Preview only. Sample prices and offers: the owner confirms real rates, photos and availability before anything is final.</p>
 </div></footer>
-<div class="sticky">
+<div class="sticky" aria-label="Quick booking">
 <a class="btn" href="tel:+918558943273">Call</a>
 <a class="btn wa" href="https://wa.me/918558943273?text=Hi%20A%20Little%20Haven%20Homestay%2C%20I%20saw%20your%20preview%20and%20want%20details." target="_blank" rel="noopener">WhatsApp</a>
-<a class="btn primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=A+Little+Haven+Homestay+Middle+Turyok%2C+Sittong+2" target="_blank" rel="noopener">Directions</a>
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=A+Little+Haven+Homestay+Middle+Turyok%2C+Sittong+2" target="_blank" rel="noopener">Directions</a>
+<a class="btn primary" href="book.html">Book</a>
 </div>
 <script src="script.js"></script></body></html>

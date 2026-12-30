@@ -9,20 +9,29 @@
 <link rel="stylesheet" href="style.css">
 <style>:root{--primary:#26343f;--accent:#a98f5f;--bg:#f5f0e6;--ink:#1f2428}</style>
 </head><body>
-<header><div class="nav"><a class="logo" href="index.html">A Little Haven Homestay</a>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar">Preview &middot; sample prices &middot; owner confirms everything</div>
+<header><div class="nav"><a class="logo" href="index.html"><span class="monogram" aria-hidden="true">A</span>A Little Haven Homestay</a>
 <nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="prices.html">Rooms</a><a href="gallery.html">Gallery</a><a href="book.html" aria-current="page">Book</a></nav></div></header>
-<main class="wrap"><h1>Book / enquire</h1>
-<p class="muted">Fill this in and it opens WhatsApp with your message ready. Nothing is booked until the owner confirms.</p>
-<form id="book-form" data-business="A Little Haven Homestay" data-whatsapp="918558943273">
+<main class="wrap" id="main"><section class="page-hero reveal"><span class="eyebrow">A Little Haven Homestay &middot; Enquiry</span>
+<h1>Book / enquire</h1>
+<p class="lede">Fill this in and WhatsApp opens with your message ready. Nothing is booked until the owner confirms.</p></section>
+<div class="book-layout reveal">
+<form class="card" id="book-form" data-business="A Little Haven Homestay" data-whatsapp="918558943273">
 <label>Your name <input name="name" required autocomplete="name"></label>
 <label>Date <input name="date" type="date"></label>
 <label>People / quantity <input name="people" type="number" min="1" inputmode="numeric"></label>
-<label>Note <textarea name="note" rows="3" placeholder="Room, table, service, timing..."></textarea></label>
+<label>Note <textarea name="note" rows="4" placeholder="Room, table, service, timing, food, pickup..."></textarea></label>
 <button class="btn wa" type="submit">Send on WhatsApp</button>
 <a class="btn" href="tel:+918558943273">Or call +91 8558943273</a>
 </form>
-<section aria-label="Location"><h2>Find us</h2>
-<p>Middle Turyok, Sittong 2</p>
+<aside class="card"><span class="eyebrow">What happens next</span><h3>Three honest steps</h3>
+<ol class="steps"><li><strong>You enquire.</strong><p class="muted">Dates, people and what you need, straight to the owner.</p></li>
+<li><strong>Owner confirms.</strong><p class="muted">Real price, availability, food and pickup, in writing.</p></li>
+<li><strong>You decide.</strong><p class="muted">No payment on this preview page, ever.</p></li></ol>
+<p class="muted">Middle Turyok, Sittong 2</p></aside></div>
+<section class="section reveal" aria-label="Location"><div class="section-head"><div><span class="eyebrow">The way here</span><h2>Find us</h2></div>
+<p class="muted">Middle Turyok, Sittong 2. Save the pin before you travel, hill roads and mobile signal can be patchy.</p></div>
 <iframe class="map" title="Google Map for A Little Haven Homestay" loading="lazy"
  src="https://www.google.com/maps?q=A+Little+Haven+Homestay+Middle+Turyok%2C+Sittong+2&amp;output=embed"></iframe>
 <p class="map-actions"><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=A+Little+Haven+Homestay+Middle+Turyok%2C+Sittong+2" target="_blank" rel="noopener">Get directions</a>
@@ -34,9 +43,10 @@
 <p><a class="btn primary" href="mailto:info.xitiz@gmail.com?subject=I%20want%20a%20website%20like%20this">info.xitiz@gmail.com</a></p>
 <p class="muted">Preview only. Sample prices and offers: the owner confirms real rates, photos and availability before anything is final.</p>
 </div></footer>
-<div class="sticky">
+<div class="sticky" aria-label="Quick booking">
 <a class="btn" href="tel:+918558943273">Call</a>
 <a class="btn wa" href="https://wa.me/918558943273?text=Hi%20A%20Little%20Haven%20Homestay%2C%20I%20saw%20your%20preview%20and%20want%20details." target="_blank" rel="noopener">WhatsApp</a>
-<a class="btn primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=A+Little+Haven+Homestay+Middle+Turyok%2C+Sittong+2" target="_blank" rel="noopener">Directions</a>
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=A+Little+Haven+Homestay+Middle+Turyok%2C+Sittong+2" target="_blank" rel="noopener">Directions</a>
+<a class="btn primary" href="book.html">Book</a>
 </div>
 <script src="script.js"></script></body></html>

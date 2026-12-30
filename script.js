@@ -16,12 +16,12 @@ if(itemsEl){
   function render(){
     const q=(search.value||'').toLowerCase();itemsEl.innerHTML='';
     data.filter(i=>(cat==='All'||i.category===cat)&&(i.name+' '+i.desc).toLowerCase().includes(q))
-    .forEach(i=>{const card=document.createElement('article');card.className='card';
-      const n=qty.get(i.name)||0;
+    .forEach(i=>{const card=document.createElement('article');
+      const n=qty.get(i.name)||0;card.className='card room-card'+(n?' selected':'');
       card.innerHTML=`<span class="pill"></span><h3></h3><p class="muted"></p>
         <p class="price">${money(i.price)} <small>/ ${i.unit}</small></p>
-        <div class="qty"><button aria-label="Remove one">\u2212</button><strong>${n}</strong>
-        <button aria-label="Add one">+</button></div>`;
+        <div class="qty"><button aria-label="Remove one ${i.name}">\u2212</button><strong aria-live="polite">${n}</strong>
+        <button aria-label="Add one ${i.name}">+</button></div>`;
       card.querySelector('.pill').textContent=i.category;
       card.querySelector('h3').textContent=i.name;
       card.querySelector('.muted').textContent=i.desc||'Sample price, owner confirms.';
@@ -56,3 +56,12 @@ const dlg=document.getElementById('lightbox');
 if(dlg){document.querySelectorAll('figure img').forEach(img=>img.onclick=()=>{
   dlg.querySelector('img').src=img.src;dlg.querySelector('img').alt=img.alt;dlg.showModal()});
   dlg.querySelector('button').onclick=()=>dlg.close()}
+// Gentle reveal, fully off for reduced-motion users.
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const revealEls=document.querySelectorAll('.reveal');
+if(reduced||!('IntersectionObserver' in window)){revealEls.forEach(el=>el.classList.add('in'))}
+else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  revealEls.forEach(el=>io.observe(el))}
+// Book form: earliest sensible date is today.
+const dateInput=document.querySelector('input[type="date"]');
+if(dateInput)dateInput.min=new Date().toISOString().slice(0,10);
